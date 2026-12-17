@@ -49,13 +49,27 @@
             border-radius: 5px;
             margin-top: 20px;
         }
+        .highlight {
+            background-color: #e8f6ee;
+            border-left: 4px solid #27ae60;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 20px; }
+        }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Privacy Policy for Plank Trainer</h1>
         <p class="last-updated"><strong>Effective Date:</strong> March 24, 2026</p>
-        <p class="last-updated"><strong>Last Updated:</strong> March 24, 2026</p>
+        <p class="last-updated"><strong>Last Updated:</strong> December 17, 2026</p>
+
+        <div class="highlight">
+            <p><strong>In short:</strong> your workout data stays on your device. The current version of the app contains no advertising, does not track you across other apps or websites, and does not access your device's advertising identifier. Apart from Apple and Google, which process your purchases, the only third-party service that receives data is RevenueCat, which handles anonymous purchase information so your Premium access works.</p>
+        </div>
         
         <h2>1. Introduction</h2>
         <p>Welcome to Plank Trainer ("we," "our," or "the app"). We are committed to protecting your privacy. This Privacy Policy explains how our mobile application collects, uses, and protects your information.</p>
@@ -73,32 +87,24 @@
         </ul>
         
         <h3>2.2 Information Collected by Third-Party Services</h3>
-        <p>Our app uses the following third-party services that may collect certain data:</p>
-        
-        <h4>Google AdMob (Advertising)</h4>
-        <p>For users without a Premium subscription, we display advertisements through Google AdMob. AdMob may collect:</p>
-        <ul>
-            <li>Device advertising identifier (IDFA on iOS, Advertising ID on Android)</li>
-            <li>Device information (model, operating system version)</li>
-            <li>IP address (for geographic ad targeting)</li>
-            <li>Ad interaction data (impressions, clicks)</li>
-        </ul>
-        <p>On iOS 14.5 and later, you will be asked for permission before any tracking occurs via the App Tracking Transparency prompt. You may decline this request, and non-personalized ads will be shown instead.</p>
-        <p>For more information, see <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</p>
-        
-        <h4>RevenueCat (Subscription Management)</h4>
-        <p>We use RevenueCat to manage in-app subscriptions. RevenueCat may collect:</p>
+        <p>Our app uses the following third-party service that may collect certain data. The app does not include any advertising or ad-measurement SDKs.</p>
+
+        <h4>RevenueCat (Purchase Management)</h4>
+        <p>We use RevenueCat to manage Premium subscriptions and one-time in-app purchases. RevenueCat may collect:</p>
         <ul>
             <li>Anonymous user identifiers</li>
             <li>Purchase and subscription history</li>
             <li>Device type and operating system version</li>
         </ul>
-        <p>RevenueCat does not collect personal information such as your name or email. For more information, see <a href="https://www.revenuecat.com/privacy/" target="_blank">RevenueCat's Privacy Policy</a>.</p>
+        <p>RevenueCat does not collect personal information such as your name or email, and it does not receive your workout data. For more information, see <a href="https://www.revenuecat.com/privacy/" target="_blank">RevenueCat's Privacy Policy</a>.</p>
         
-        <h3>2.3 Push Notification Data</h3>
+        <h3>2.3 Advertising in Earlier Versions</h3>
+        <p>Earlier versions of the app (version 1.7.1 and below) displayed advertisements from Google AdMob to users without Premium. In those versions, AdMob could collect device information, ad interaction data, an approximate location based on IP address, and the device advertising identifier (on iOS, only if you allowed tracking through Apple's App Tracking Transparency prompt). That data is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. Current versions of the app contain no advertising and no AdMob code. To stop any ad-related data collection, update the app to the latest version.</p>
+
+        <h3>2.4 Push Notification Data</h3>
         <p>If you enable push notifications, we use the device's notification system to send you workout reminders. We only store notification preferences locally on your device.</p>
         
-        <h3>2.4 Information We Do NOT Collect</h3>
+        <h3>2.5 Information We Do NOT Collect</h3>
         <p>We do not collect:</p>
         <ul>
             <li>Personal identification information (name, email, phone number)</li>
@@ -106,6 +112,8 @@
             <li>Photos, videos, or other media files</li>
             <li>Contact lists</li>
             <li>Health data beyond what you manually input for workouts</li>
+            <li>Your device's advertising identifier (IDFA / Advertising ID)</li>
+            <li>Browsing history or activity in other apps and websites</li>
         </ul>
         
         <h2>3. How We Use Your Information</h2>
@@ -115,29 +123,22 @@
             <li>Enable you to create and manage custom training plans</li>
             <li>Provide workout reminders through push notifications (if enabled)</li>
             <li>Manage your subscription status and premium features</li>
-            <li>Display relevant advertisements (for non-Premium users)</li>
             <li>Enhance your user experience within the app</li>
         </ul>
         
-        <h2>4. Advertising</h2>
-        <p>Plank Trainer displays advertisements to users who have not purchased a Premium subscription. Ads are served by Google AdMob and may include banner ads and interstitial ads.</p>
-        <ul>
-            <li><strong>Personalized Ads:</strong> If you grant tracking permission (iOS) or have not opted out of personalized ads (Android), ads may be tailored based on your interests.</li>
-            <li><strong>Non-Personalized Ads:</strong> If you decline tracking permission or opt out, you will still see ads, but they will not be personalized.</li>
-            <li><strong>Premium Users:</strong> Users with an active Premium subscription do not see any advertisements.</li>
-        </ul>
-        
-        <h2>5. In-App Subscriptions</h2>
-        <p>Plank Trainer offers Premium subscription plans (Weekly, Monthly, and Yearly). Subscriptions are processed through Apple App Store or Google Play Store. We do not directly collect or store your payment information. All payment processing is handled by Apple or Google according to their respective privacy policies.</p>
+        <h2>4. No Advertising or Tracking</h2>
+        <p>Plank Trainer does not display advertisements and does not track you. We do not link data collected in the app with data from other companies' apps, websites, or offline sources, and we do not share data with advertisers or data brokers. Because the app does not track you, it does not show Apple's App Tracking Transparency (ATT) prompt.</p>
+
+        <h2>5. In-App Purchases</h2>
+        <p>Plank Trainer offers Premium as an auto-renewable subscription or as a one-time Lifetime purchase. Purchases are processed through Apple App Store or Google Play Store. We do not directly collect or store your payment information. All payment processing is handled by Apple or Google according to their respective privacy policies.</p>
         
         <h2>6. Data Storage and Security</h2>
-        <p>Your workout data, custom plans, and app settings are stored locally on your device using secure storage mechanisms provided by your mobile operating system. Subscription status is managed through Apple/Google and RevenueCat's secure infrastructure.</p>
+        <p>Your workout data, custom plans, and app settings are stored locally on your device using secure storage mechanisms provided by your mobile operating system. Subscription and purchase status is managed through Apple/Google and RevenueCat's secure infrastructure.</p>
         
         <h2>7. Data Sharing and Third Parties</h2>
-        <p>We do not sell your personal data to any third parties. Data may be shared with the following services solely for the purposes described in this policy:</p>
+        <p>We do not sell your personal data to any third parties, and we do not share it with advertisers or data brokers. Data may be shared with the following services solely for the purposes described in this policy:</p>
         <ul>
-            <li><strong>Google AdMob:</strong> For serving advertisements (non-Premium users only)</li>
-            <li><strong>RevenueCat:</strong> For subscription management and validation</li>
+            <li><strong>RevenueCat:</strong> For subscription and purchase management and validation</li>
             <li><strong>Apple/Google:</strong> For processing in-app purchases</li>
         </ul>
         
@@ -158,13 +159,11 @@
             <li><strong>Access:</strong> All your workout data is accessible within the app</li>
             <li><strong>Delete:</strong> You can delete your workout history and custom plans within the app, or uninstall the app to remove all local data</li>
             <li><strong>Modify:</strong> You can edit your custom training plans and settings at any time</li>
-            <li><strong>Opt-out of Tracking:</strong> On iOS, you can deny the App Tracking Transparency prompt. On Android, you can opt out of personalized ads in your device settings.</li>
             <li><strong>Opt-out of Notifications:</strong> You can disable push notifications in the app settings or your device settings</li>
-            <li><strong>Remove Ads:</strong> You can purchase a Premium subscription to remove all advertisements</li>
         </ul>
         
         <h2>11. Data Retention</h2>
-        <p>Your local data is retained on your device until you choose to delete it manually or uninstall the app. Subscription records are retained by Apple/Google and RevenueCat according to their data retention policies.</p>
+        <p>Your local data is retained on your device until you choose to delete it manually or uninstall the app. Subscription and purchase records are retained by Apple/Google and RevenueCat according to their data retention policies.</p>
         
         <h2>12. Changes to This Privacy Policy</h2>
         <p>We may update this Privacy Policy from time to time. We will notify you of any changes by:</p>
@@ -175,7 +174,7 @@
         <p>Your continued use of the app after any changes constitutes acceptance of the updated Privacy Policy.</p>
         
         <h2>13. International Users</h2>
-        <p>Third-party services (Google AdMob, RevenueCat) may process data in countries outside your own. These services comply with applicable data protection regulations. Your local workout data remains on your device and is not transferred internationally.</p>
+        <p>RevenueCat may process anonymous purchase data in countries outside your own, in accordance with its privacy policy. Your local workout data remains on your device and is not transferred internationally.</p>
         
         <h2>14. Disclaimer</h2>
         <p>Plank Trainer is a fitness application intended to assist with exercise routines. It is not a substitute for professional medical advice. Please consult with a healthcare provider before beginning any exercise program.</p>
